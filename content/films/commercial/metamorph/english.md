@@ -1,0 +1,15 @@
+---
+title: Metamorphosis Book Release
+video: 4fpWAWvL4aE
+poster: martini-poster.jpeg
+---
+
+Book.
+
+## Equipment
+- Blackmagic Pocket Cinema Camera 6k
+- Zhiyun Weebill 2 gimbal
+- DaVinci Resolve Studio
+
+## Credits
+Filmed, Edited and Composed by Meurig Jenkins

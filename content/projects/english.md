@@ -1,4 +1,0 @@
----
-menu: projects
-title: Projects
----
