@@ -1,7 +1,7 @@
 ---
 title: Llyfr Metamorphosis Cyhoeddiad
 video: 4fpWAWvL4aE
-poster: martini-poster.jpeg
+poster: metamorph-poster.png
 ---
 
 Llyfr.
