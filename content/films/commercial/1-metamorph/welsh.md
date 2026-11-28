@@ -1,5 +1,5 @@
 ---
-title: Llyfr Metamorphosis Cyhoeddiad
+title: Cyhoeddiad Llyfr Metamorphosis
 video: 4fpWAWvL4aE
 poster: metamorph-poster.png
 ---
