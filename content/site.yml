@@ -12,14 +12,20 @@ menu:
 # The order of the pages inside a folder, both in its dropdown menu and on
 # its page. Same rules as the menu: anything not listed goes at the end.
 order:
-  projects:
-    - personal
+  films:
+    - shortfilms
     - commercial
-  projects/commercial:
-    - martini
-    - experience
-    - apparel
-  projects/personal:
+  films/commercial:
+    - 1-metamorph
+    - metapoets
+    - 3-apparel
+    - 4-experience
+    - 5-martini
+  films/shortfilms:
+    - lowland
+    - vultures
+    - vulturestrailer
+    - luna2
     - luna
     - brummie
   shortfilms:
