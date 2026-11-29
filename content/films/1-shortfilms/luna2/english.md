@@ -1,7 +1,7 @@
 ---
 title: Luna Ponders
 video: nqjJEfobfKM
-poster: luna2-poster.jpeg
+poster: luna2-poster.png
 ---
 
 Getting some shots of Luna and company

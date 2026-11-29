@@ -1,7 +1,7 @@
 ---
 title: Luna Ponders
 video: nqjJEfobfKM
-poster: luna2-poster.jpeg
+poster: luna2-poster.png
 ---
 
 Cael mwy o shots o Luna a cwmni.
