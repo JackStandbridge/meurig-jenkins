@@ -1,4 +1,4 @@
 ---
-menu: shortfilms
-title: Short Films
+menu: commercial
+title: Commercial Projects
 ---
