@@ -13,15 +13,15 @@ menu:
 # its page. Same rules as the menu: anything not listed goes at the end.
 order:
   films:
-    - shortfilms
-    - commercial
-  films/commercial:
+    - 1-shortfilms
+    - 2-commercial
+  films/2-commercial:
     - 1-metamorph
     - metapoets
     - 3-apparel
     - 4-experience
     - 5-martini
-  films/shortfilms:
+  films/1-shortfilms:
     - lowland
     - vultures
     - vulturestrailer
