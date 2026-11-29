@@ -16,10 +16,11 @@ order:
     - 1-shortfilms
     - 2-commercial
   films/1-shortfilms:
+    - jaw
     - lowland
+    - luna2
     - vultures
     - vulturestrailer
-    - luna2
     - luna
     - brummie
   films/2-commercial:
