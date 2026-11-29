@@ -1,7 +1,6 @@
 ---
 title: Glass Vultures
 video: r4FoWiYlyso
-video: a_qVXez5fGs
 poster: vultures.png
 images:
   - file: vultures-reel-1.jpeg
