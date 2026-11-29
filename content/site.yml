@@ -15,12 +15,6 @@ order:
   films:
     - 1-shortfilms
     - 2-commercial
-  films/2-commercial:
-    - 1-metamorph
-    - metapoets
-    - 3-apparel
-    - 4-experience
-    - 5-martini
   films/1-shortfilms:
     - lowland
     - vultures
@@ -28,6 +22,13 @@ order:
     - luna2
     - luna
     - brummie
+  films/2-commercial:
+    - 1-metamorph
+    - metapoets
+    - 3-apparel
+    - 4-experience
+    - 5-martini
+
   shortfilms:
     - stanza
     - trosech
