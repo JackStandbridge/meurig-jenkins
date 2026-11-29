@@ -1,4 +1,4 @@
 ---
-menu: short films
-title: Short Films
+menu: sports
+title: Sports Media
 ---

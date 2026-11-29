@@ -1,4 +1,4 @@
 ---
-menu: ffilmiau fer
-title: Ffilmiau Fer
+menu: chwaraeon
+title: Cyfryngau Chwaraeon
 ---
