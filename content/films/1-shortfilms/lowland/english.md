@@ -1,6 +1,7 @@
 ---
 title: The Lowland Hundred
 video: fHXYuxmlE_E
+poster: lowland-poster.jpg
 ---
 
 A short film about a radio presenter as he looks back over his life.

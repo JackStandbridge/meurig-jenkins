@@ -1,6 +1,7 @@
 ---
 title: The Lowland Hundred
 video: fHXYuxmlE_E
+poster: lowland-poster.jpg
 ---
 
 Ffilm fer am gyflwynydd radio wrth iddo edrych yn ôl ar ei fywyd.
