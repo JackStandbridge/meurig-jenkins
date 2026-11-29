@@ -1,5 +1,5 @@
 ---
-title: Just as Welsh Pitch Deck Scene
+title: Just as Welsh - Pitch Deck Scene
 video: jjlcGYgJLW8
 poster: jaw-poster.png
 ---
