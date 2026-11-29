@@ -22,13 +22,7 @@ images:
     description: Image description in Welsh
 ---
 
-Casgliad o straeon ar y thema o farwolaeth yw <i>Glass Vultures</i>. Ein hamcan oedd creu ffilmau byr, gan ddysgu o’r camgymeriadau anochel yn byddem yn eu gwneud. Hefyd, cyfle oedd hyn i weithio gyda phobl dalentog yr ardal.
-
-Wedi prynu’r cyfarpar, aethom ati i ffilmio’r rhan gyntaf, sydd ar hyn o bryd mewn ôl-gynhyrchiad.
-
-Fe drechom ni’r anawsterau o sicrhau caniatád  lleoliadau ffilmio, llunio byrddau stori, a chyfyngderau amser. Bu’n rhaid ini addasu i broblemau a gododd.
-
-Mae rhan un mewn ôl-gynhyrchiad. Mae rhannau dau a thri ar hyn o bryd mewn rhag-gynhyrchiad.
+<i>Glass Vultures</i> - film fer ar y thema o farwolaeth. 
 
 ## Cyfarpar
 - BlackMagic Pocket Cinema Camera 6k

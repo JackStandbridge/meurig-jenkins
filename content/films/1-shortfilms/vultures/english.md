@@ -22,13 +22,7 @@ images:
     description: Image description in English
 ---
 
-<i>Glass Vultures</i> is an anthology on the theme of death. The purpose was to create short films, learning from the inevitable mistakes we would make in the process.  This was also an opportunity to work with local talent.
-
-We bought the equipment, and planned and filmed the first episode, which is currently in post-production.
-
-We overcame the hurdles of acquiring permission for locations in which to shoot, making storyboards, and the constraints of time. We adapted to problems as they occurred.
-
-Episode one is in post-production. Episodes two and three are currently in pre-production.
+<i>Glass Vultures</i> - a short film on the theme of death.
 
 ## Equipment
 - BlackMagic Pocket Cinema Camera 6k
