@@ -1,5 +1,5 @@
 ---
-title: Luna Ponders
+title: Mae Luna Yn Myfyrio
 video: nqjJEfobfKM
 poster: luna2-poster.png
 ---
