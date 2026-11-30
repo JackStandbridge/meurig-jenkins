@@ -3,7 +3,7 @@ title: Coventry Blaze 2026 Season Intro
 video: G1tJ25H1brU
 poster: blaze2026-poster.png
 images:
-  - file: blaze2026-reel-1.jpeg
+  - file: blaze2026-reel-1.png
     description: Grant Mismash
 ---
 
