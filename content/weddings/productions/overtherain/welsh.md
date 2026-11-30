@@ -15,4 +15,4 @@ Yn ogystal â ffilmio, creais graffeg symudol ac ymgorffori teitlau golygfeydd y
 
 ## Credydau
 Cyfarwyddwr/Coreograffydd: Elena Heminsley
-Cyfarwyddwr/Cameräwr/Golygydd: Meurig Jenkins.
+Cameräwr/Golygydd: Meurig Jenkins.
