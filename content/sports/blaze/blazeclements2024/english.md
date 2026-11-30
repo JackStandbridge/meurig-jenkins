@@ -1,5 +1,5 @@
 ---
-title: Coventry Blaze - Pre-season video Clements Cut
+title: Coventry Blaze - Pre-season Video Clements Cut
 video: RI2JRqdjr4k
 poster: clemint-poster.png
 images:
