@@ -12,5 +12,5 @@ Gêm bêl-fasged yr <i>Ynys Môn Celts</i> yn erbyn y <i>Archers Caerdydd</i> �
 - DaVinci Resolve Studio
 
 ## Credydau
-Director/Cameraman/Editor: Meurig Jenkins.
+Cyfarwyddwr/Cameräwr/Golygydd: Meurig Jenkins.
 Assistant Editor: Noel Davies

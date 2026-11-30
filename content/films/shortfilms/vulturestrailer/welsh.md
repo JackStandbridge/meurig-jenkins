@@ -16,7 +16,7 @@ poster: GnMTrailerTitleCard.png
 ## Credydau
 Ysgrifenedig a Chyfarwyddo gan Meurig Jenkins
 Sinematograffi: Griff Edwards
-Camera: Griff Edwards
+Cameräwr: Griff Edwards
 Rhedwr: Matthew Southgate, Eban Jones
 Ymgynghorydd VFX: Niamh Moran
 Colur: Tasmin Lucy Smith-Brown, Hannah Ashworth, Alicia Kate

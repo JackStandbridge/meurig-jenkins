@@ -29,7 +29,7 @@ Fideo sy'n cyflwyno'r cyn-gêm ar gyfer tymor 2026/2027 y <i>Coventry Blaze</i>,
 - DaVinci Resolve Studio
 
 ## Credydau
-Cyfarwyddwr/Gweithredwr Camera/Golygydd: Meurig Jenkins.
+Cyfarwyddwr/Cameräwr/Golygydd: Meurig Jenkins.
 Prif Trydanwr: Peter Huyton
 Cast: Tîm hoci iâ Coventry Blaze
 
