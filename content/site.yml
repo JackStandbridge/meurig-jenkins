@@ -35,6 +35,10 @@ order:
     - trosech
     - vultures
 
+  weddings:
+    - proposal
+    - production
+
 # Where the icons at the bottom of every page link to. Remove a line to hide
 # that icon.
 links:
