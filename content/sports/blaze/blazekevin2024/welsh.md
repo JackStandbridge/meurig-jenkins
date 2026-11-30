@@ -2,6 +2,17 @@
 title: Coventry Blaze - Pre-season Video Moore Cut
 video: bqNUDxXTt30
 poster: kevint-poster.png
+images:
+  - file: kevint-reel-1.png
+    description: Moore
+  - file: kevint-reel-2.png
+    description: Moore
+  - file: kevint-reel-3.png
+    description: Moore
+  - file: kevint-reel-4.png
+    description: Moore
+  - file: kevint-reel-5.png
+    description: Moore
 ---
 
 Fideo sy'n cyflwyno'r cyn-gêm ar gyfer tymor 2026/2027 y <i>Coventry Blaze</i>, tîm hoci iâ yn y gynghrair elît.
