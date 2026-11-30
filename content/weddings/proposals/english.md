@@ -1,4 +1,4 @@
 ---
-menu: productions
-title: Productions
+menu: proposals
+title: Proposals
 ---

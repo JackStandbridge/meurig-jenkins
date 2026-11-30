@@ -1,4 +1,4 @@
 ---
-menu: proposals
-title: Proposals
+menu: cynyrchiadau
+title: Cynyrchiadau
 ---
