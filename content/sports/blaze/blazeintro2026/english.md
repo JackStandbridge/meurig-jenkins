@@ -1,5 +1,5 @@
 ---
-title: Coventry Blaze 2026 Season Intro
+title: Coventry Blaze 2026/2027 Season Intro
 video: G1tJ25H1brU
 poster: blaze2026-poster.png
 images:
