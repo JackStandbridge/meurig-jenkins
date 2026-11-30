@@ -5,6 +5,12 @@ poster: blaze2026-poster.png
 images:
   - file: blaze2026-reel-1.png
     description: Grant Mismash
+  - file: blaze2026-reel-2.png
+    description: Sisu Heikkeri in practice
+  - file: blaze2026-reel-3.png
+    description: Connor Russell
+  - file: blaze2026-reel-4.png
+    description: A few Blaze players watching during practice
 ---
 
 The 2026/2027 pre-game intro video for the <i>Coventry Blaze</i>, an elite league ice hockey team.

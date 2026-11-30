@@ -5,6 +5,12 @@ poster: blaze2026-poster.png
 images:
   - file: blaze2026-reel-1.png
     description: Grant Mismash
+  - file: blaze2026-reel-2.png
+    description: Sisu Heikkeri yn ystod ymarfer
+  - file: blaze2026-reel-3.png
+    description: Connor Russell
+  - file: blaze2026-reel-4.png
+    description: Chwaraewyr Blaze yn gwylio yn ystod ymarfer
 ---
 
 Fideo sy'n cyflwyno'r cyn-gêm ar gyfer tymor 2026/2027 y <i>Coventry Blaze</i>, tîm hoci iâ yn y gynghrair elît.
