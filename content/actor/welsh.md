@@ -15,7 +15,7 @@ Bu bron imi gael fy magu yn y theatr. Cymerais ran mewn dramâu (<i>The Goalkeep
 
 Ar hyn o bryd rwyn dilyn gyrfa yn y diwydiant ffilm, fel actor, dramodydd a chyfarwyddwr.  Rwyn ceisio perffeithio fy arddull, ac archwilio cymaint o gyfleoedd a phosibl.
 
-Croeso i chi <a href="mailto:meurigjenkinscyd@gmail.com">gysylltu</a> â mi os ydych am gyd-weithio, neu’n gallu cynnig cyfle imi gymryd rhan yn eich prosiect.
+Croeso i chi <a href="mailto:pendraigfilms@gmail.com">gysylltu</a> â mi os ydych am gyd-weithio, neu’n gallu cynnig cyfle imi gymryd rhan yn eich prosiect.
 
 
 CV
