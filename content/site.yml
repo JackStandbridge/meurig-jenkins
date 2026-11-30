@@ -13,9 +13,9 @@ menu:
 # its page. Same rules as the menu: anything not listed goes at the end.
 order:
   films:
-    - 1-shortfilms
+    - shortfilms
     - 2-commercial
-  films/1-shortfilms:
+  films/shortfilms:
     - jaw
     - lowland
     - luna2
@@ -30,7 +30,7 @@ order:
     - 4-experience
     - 5-martini
 
-  shortfilms:
+  sports:
     - stanza
     - trosech
     - vultures
