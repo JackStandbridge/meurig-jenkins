@@ -3,15 +3,15 @@ title: Coventry Blaze - Pre-season Video Moore Cut
 video: bqNUDxXTt30
 poster: kevint-poster.png
 images:
-  - file: kevint-reel-1.png
+  - file: kevint-reel-1.jpg
     description: Moore
-  - file: kevint-reel-2.png
+  - file: kevint-reel-2.jpg
     description: Moore
-  - file: kevint-reel-3.png
+  - file: kevint-reel-3.jpg
     description: Moore
-  - file: kevint-reel-4.png
+  - file: kevint-reel-4.jpg
     description: Moore
-  - file: kevint-reel-5.png
+  - file: kevint-reel-5.jpg
     description: Moore
 ---
 
