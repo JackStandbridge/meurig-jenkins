@@ -27,3 +27,8 @@ The 2026/2027 pre-game intro video for the <i>Coventry Blaze</i>, an elite leagu
 - Blackmagic Pocket Cinema Camera 6k
 - Ronin RS3 Gimbal
 - DaVinci Resolve Studio
+
+## Credits
+Director/Cameraman/Editor: Meurig Jenkins.
+Gaffer: Peter Huyton
+Cast: The Coventry Blaze Ice Hockey Team
