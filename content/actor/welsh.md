@@ -4,6 +4,9 @@ title: rîl sioe
 video: fHXYuxmlE_E
 ---
 
+
+<b><u>Tudalen wrthi'n cael ei hadeiladu</b></u>
+
 Ffilmwr o Aberystwyth wyf i, sydd yn awr yn byw yn Sir Fôn, Gogledd Cymru.
 
 Ysbrydolir fy ffilmau gan sefyllfaoedd a phersonoliaethau pell ac agos. Rydw i wastad yn ceisio archwilio odrwydd bywyd pob dydd.
@@ -18,4 +21,4 @@ Croeso i chi <a href="mailto:meurigjenkinscyd@gmail.com">gysylltu</a> â mi os y
 CV
 ---
 
-List o pethau dw'i di bod mewn
+
