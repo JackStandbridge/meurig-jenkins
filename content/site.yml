@@ -14,7 +14,7 @@ menu:
 order:
   films:
     - shortfilms
-    - 2-commercial
+    - commercial
   films/shortfilms:
     - jaw
     - lowland
@@ -23,12 +23,12 @@ order:
     - vulturestrailer
     - luna
     - brummie
-  films/2-commercial:
-    - 1-metamorph
+  films/commercial:
+    - metamorph
     - metapoets
-    - 3-apparel
-    - 4-experience
-    - 5-martini
+    - apparel
+    - experience
+    - martini
 
   sports:
     - stanza
