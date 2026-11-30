@@ -31,9 +31,15 @@ order:
     - martini
 
   sports:
-    - stanza
-    - trosech
-    - vultures
+    - blaze
+    - bball
+  sports/blaze:
+    - blazeintro2026
+    - blazekevin2024
+    - blazeclements2024
+  sports/bball:
+    - vsarchers1
+    - vsstorm1
 
   weddings:
     - proposal
