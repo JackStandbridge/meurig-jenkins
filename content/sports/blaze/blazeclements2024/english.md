@@ -18,6 +18,7 @@ The 2024 pre-season interview video for the <i>Coventry Blaze Ice Hockey Team's<
 
 ## Equipment
 - Blackmagic Pocket Cinema Camera 6k
+- Kenro Twin Tube Tripod
 - Ronin RS3 Gimbal
 - DaVinci Resolve Studio
 
