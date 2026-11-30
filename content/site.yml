@@ -44,6 +44,11 @@ order:
   weddings:
     - proposals
     - productions
+  weddings/proposals:
+    - petesaps
+  weddings/productions:
+    - bubbxmas25
+    - overtherain
 
 # Where the icons at the bottom of every page link to. Remove a line to hide
 # that icon.
