@@ -1,4 +1,4 @@
 ---
-menu: shortfilms
+menu: short films
 title: Short Films
 ---
