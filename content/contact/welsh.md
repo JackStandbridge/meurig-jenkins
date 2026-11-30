@@ -1,6 +1,6 @@
 ---
-menu: amdanaf i
-title: Amdanaf i
+menu: cysylltu
+title: Cysylltu
 photos:
   - file: profile2.jpeg
     description: Meurig Jenkins

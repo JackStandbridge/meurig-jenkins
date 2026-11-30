@@ -1,6 +1,6 @@
 ---
-menu: about
-title: About me
+menu: contact
+title: Contact
 photos:
   - file: profile2.jpeg
     description: Meurig Jenkins
