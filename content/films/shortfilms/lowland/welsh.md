@@ -4,9 +4,9 @@ video: fHXYuxmlE_E
 poster: lowland-poster.jpg
 ---
 
-Ffilm fer am gyflwynydd radio wrth iddo edrych yn ôl ar ei fywyd.
+<u><b>Yn y cyfnod ôl-gynhyrchu</b></u>
 
-<b>Yn y cyfnod ôl-gynhyrchu</b>
+Ffilm fer am gyflwynydd radio wrth iddo edrych yn ôl ar ei fywyd.
 
 ## Cyfarpar
 - Blackmagic Pocket Cinema Camera 6k
