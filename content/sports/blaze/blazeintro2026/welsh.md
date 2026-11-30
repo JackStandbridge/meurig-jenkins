@@ -15,6 +15,10 @@ images:
     description: Sisu Heikkeri
   - file: blaze2026-reel-6.png
     description: Sgwrs tîm yn ystod sesiwn ymarfer y Blaze
+  - file: blaze2026-reel-7.png
+    description: Ryan Richardson yn lapio ei ffon hoci
+  - file: blaze2026-reel-8.png
+    description: Y Blaze yn ymgynnull ar ddiwedd yr ymarfer.
 ---
 
 Fideo sy'n cyflwyno'r cyn-gêm ar gyfer tymor 2026/2027 y <i>Coventry Blaze</i>, tîm hoci iâ yn y gynghrair elît.

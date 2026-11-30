@@ -15,6 +15,10 @@ images:
     description: Sisu Heikkeri
   - file: blaze2026-reel-6.png
     description: Team talk during Blaze's practice
+  - file: blaze2026-reel-7.png
+    description: Ryan Richardson taping his hockey stick
+  - file: blaze2026-reel-8.png
+    description: The Blaze huddle up at the end of practice
 ---
 
 The 2026/2027 pre-game intro video for the <i>Coventry Blaze</i>, an elite league ice hockey team.
