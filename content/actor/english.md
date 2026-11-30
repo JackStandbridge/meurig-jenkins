@@ -1,5 +1,5 @@
 ---
-menu: acting
+menu: actor
 title: Showreel
 video: fHXYuxmlE_E
 ---
