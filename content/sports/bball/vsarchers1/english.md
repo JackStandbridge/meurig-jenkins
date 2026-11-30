@@ -4,7 +4,7 @@ video: 89i_JfgzJfs
 poster: vsarchers1-poster.png
 ---
 
-The <i>Ynys Môn Celts</i> game against the Cardiff Archers basketball game, at the Brailsford Leisure Center in Bangor on the 14th of February, 2025.
+The <i>Ynys Môn Celts</i> game against the <i>Cardiff Archers</i> basketball game, at the Brailsford Leisure Center in Bangor on the 14th of February, 2025.
 
 ## Equipment
 - Blackmagic Pocket Cinema Camera 6k
