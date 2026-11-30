@@ -1,4 +1,4 @@
 ---
 menu: coventry blaze
-title: Coventry Blaze-
+title: Coventry Blaze
 ---
