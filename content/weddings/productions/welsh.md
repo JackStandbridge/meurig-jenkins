@@ -1,0 +1,4 @@
+---
+menu: proposals
+title: Proposals
+---

@@ -42,8 +42,8 @@ order:
     - vsstorm1
 
   weddings:
-    - proposal
-    - production
+    - proposals
+    - productions
 
 # Where the icons at the bottom of every page link to. Remove a line to hide
 # that icon.
