@@ -5,6 +5,13 @@ poster: clemint-poster.png
 images:
   - file: clemint-reel-1.png
     description: Clements
+  - file: clemint-reel-2.jpg
+    description: Clements
+  - file: clemint-reel-3.jpg
+    description: Clements
+  - file: clemint-reel-4.jpg
+    description: Clements
+
 ---
 
 The 2024 pre-season interview video for the <i>Coventry Blaze Ice Hockey Team's</i> player #58 David Clements.
